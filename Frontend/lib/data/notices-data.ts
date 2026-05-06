@@ -1,0 +1,55 @@
+export const notices = [
+  {
+    id: 1,
+    title: 'Annual Sports Day',
+    content: 'Annual sports day will be conducted on 15th January 2024. All students are requested to participate.',
+    date: '2024-01-15',
+    author: 'Principal',
+    priority: 'high',
+    audience: 'All',
+  },
+  {
+    id: 2,
+    title: 'Mid-term Exams Schedule',
+    content: 'Mid-term examinations will commence from 20th January 2024. Schedule is available at the office.',
+    date: '2024-01-12',
+    author: 'Academic Coordinator',
+    priority: 'high',
+    audience: 'Students & Parents',
+  },
+  {
+    id: 3,
+    title: 'Parent-Teacher Meeting',
+    content: 'Parent-Teacher meeting scheduled for 25th January 2024 from 3:00 PM to 5:00 PM.',
+    date: '2024-01-10',
+    author: 'Vice Principal',
+    priority: 'medium',
+    audience: 'Parents',
+  },
+  {
+    id: 4,
+    title: 'Holiday Announcement',
+    content: 'School will remain closed on 26th January (Republic Day). Classes will resume from 27th January.',
+    date: '2024-01-08',
+    author: 'Administration',
+    priority: 'low',
+    audience: 'All',
+  },
+  {
+    id: 5,
+    title: 'Uniform Price Update',
+    content: 'New uniform price effective from February 2024: Shirt ₹500, Pants ₹600, Shoes ₹1000.',
+    date: '2024-01-05',
+    author: 'Administration',
+    priority: 'low',
+    audience: 'Parents',
+  },
+]
+
+export const noticeCategories = [
+  { id: 1, name: 'Academic' },
+  { id: 2, name: 'Administrative' },
+  { id: 3, name: 'Sports' },
+  { id: 4, name: 'Events' },
+  { id: 5, name: 'Announcements' },
+]
